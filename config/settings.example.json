@@ -1,0 +1,30 @@
+{
+  "wechat": {
+    "account_name": "汇哲",
+    "biz_id": "",
+    "uin": "",
+    "key": "",
+    "article_keyword": "每日信息安全意识提示",
+    "cookie": "",
+    "token": "",
+    "_comment": "biz_id/uin/key 需通过 wechatDownload 工具抓包获取，见 AUTO_PROMPT.md"
+  },
+  "dingtalk": {
+    "webhook_url": "https://oapi.dingtalk.com/robot/send?access_token=YOUR_ACCESS_TOKEN",
+    "secret": "",
+    "_comment": "填入钉钉群机器人的 Webhook 地址；若启用了加签，填入 SEC 开头的密钥"
+  },
+  "image_processing": {
+    "crop_bottom_ratio": 0.06,
+    "_comment": "底部裁剪比例，0.06=裁掉6%；先用 --test-crop 测试效果再调整"
+  },
+  "scheduler": {
+    "cron_hour": 8,
+    "cron_minute": 0,
+    "_comment": "每天 08:00 执行，公众号通常在早上发布，建议设在发布后 30 分钟内"
+  },
+  "paths": {
+    "output_dir": "./output",
+    "log_dir": "./logs"
+  }
+}

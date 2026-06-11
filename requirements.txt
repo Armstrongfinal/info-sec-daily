@@ -1,0 +1,7 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+Pillow>=10.0.0
+APScheduler>=3.10.0
+lxml>=5.0.0
+# 可选：加速图片裁剪像素扫描（有 numpy 时毫秒级，无 numpy 用 PIL 采样）
+numpy>=1.24.0

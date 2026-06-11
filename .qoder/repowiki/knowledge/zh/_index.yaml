@@ -1,0 +1,20 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: zh-CN
+branch: Q0DeR-MaG1C-BrAnCh-Fo2-NoN-GiT-Or-No-C0MmIt
+exported_at: "2026-06-11T11:59:52Z"
+modules:
+    "":
+        dir_name: 每日信息安全意识提示自动化
+        title: 每日信息安全意识提示自动化
+        scope:
+            - .gitignore
+            - requirements.txt
+            - run.sh
+            - config/
+            - src/
+            - AUTO_PROMPT.md
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []

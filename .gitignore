@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 输出和日志（不提交到仓库）
+output/*.png
+output/*.jpg
+output/.sent_history.json
+logs/*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 配置（包含敏感信息，不提交）
+# 如需提交模板，请创建 settings.example.json
+config/settings.json
